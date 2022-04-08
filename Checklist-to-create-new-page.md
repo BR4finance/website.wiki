@@ -1,0 +1,7 @@
+- [ ] Duplicate component
+- [ ] Rename const function and export default
+- [ ] Modify App.js
+  - [ ] Import new component
+  - [ ] Add component to App() function
+- [ ] Duplicate scss/component
+- [ ] Check texts.json
