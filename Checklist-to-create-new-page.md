@@ -5,3 +5,4 @@
   - [ ] Add component to App() function
 - [ ] Duplicate scss/component
 - [ ] Check texts.json
+- [ ] add scss/component to _components.scss
